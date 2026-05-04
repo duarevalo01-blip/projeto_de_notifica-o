@@ -1,0 +1,63 @@
+:root {
+  --corp-ink: #0a1628;
+  --corp-ink-soft: #1c2d4a;
+  --corp-surface: #ffffff;
+  --corp-line: rgba(15, 40, 80, 0.12);
+  --corp-accent: #0066cc;
+  --corp-accent-2: #004a99;
+  --corp-warn: #b45309;
+  --corp-danger: #b91c1c;
+  --corp-muted: #5c6b82;
+  --corp-radius: 12px;
+  --corp-font: "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--corp-font);
+  color: var(--corp-ink);
+  background: #f0f3f8;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@keyframes corpFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes corpShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
